@@ -37,6 +37,7 @@ plutil -replace CFBundleVersion -string "$VERSION" "$PLIST"
 plutil -replace NSHighResolutionCapable -bool true "$PLIST"
 plutil -replace UTImportedTypeDeclarations -json '[{"UTTypeIdentifier":"com.axon.abf","UTTypeDescription":"Axon Binary File","UTTypeConformsTo":["public.data"],"UTTypeIconFile":"abf_doc.icns","UTTypeTagSpecification":{"public.filename-extension":["abf","ABF"]}}]' "$PLIST"
 plutil -replace CFBundleDocumentTypes -json '[{"CFBundleTypeName":"Axon Binary File","CFBundleTypeRole":"Viewer","CFBundleTypeIconFile":"abf_doc.icns","LSHandlerRank":"Owner","LSItemContentTypes":["com.axon.abf"]}]' "$PLIST"
+cp LICENSE "dist/$APP.app/Contents/Resources/LICENSE"
 codesign --force --deep --sign - "dist/$APP.app"
 
 echo "==> DMG"

@@ -1,6 +1,6 @@
 # Gigaseal（原 ABF Viewer）— 项目说明（给 Claude Code）
 
-用户：中文交流（简体）。目标：在 macOS 上做一个**像 Windows 版 Clampfit 一样顺手**、且非常快的 ABF 查看器。仓库公开，MIT。
+用户：中文交流（简体）。目标：在 macOS 上做一个**像 Windows 版 Clampfit 一样顺手**、且非常快的 ABF 查看器。仓库公开，项目原创内容采用 [MITNC-1.0 许可](LICENSE)，排除智能助手 Claude 的开发商等主体。
 
 0.4.2 起对外名字是 **Gigaseal**（App、dmg、bundle id `io.github.sigmapj.gigaseal`、仓库 `SigmaPJ/gigaseal`）。
 源码文件名 `abfview.py`、QSettings 键（`jonway` / `abfview`）、环境变量 `ABFVIEW_SETTINGS` 故意没改：改了用户的偏好设置会丢。

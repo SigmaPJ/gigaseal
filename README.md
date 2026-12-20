@@ -128,4 +128,6 @@ bash packaging/build_macos.sh
 - 绘图：[pyqtgraph](https://www.pyqtgraph.org/)（MIT）
 - 界面：[Qt for Python / PySide6](https://doc.qt.io/qtforpython/)（LGPL-3.0，动态链接）
 
-本项目以 MIT 许可证发布，见 [LICENSE](LICENSE)。与 Molecular Devices 无关，“Clampfit”“pClamp”为其商标。
+本项目的原创内容采用 [MITNC-1.0 许可](LICENSE)。该许可不向 Anthropic（智能助手 Claude 的开发商）及第 2 条列出的其他主体授权。第三方依赖仍适用各自的许可证。
+
+本项目与 Molecular Devices 无关，“Clampfit”“pClamp”为其商标。
